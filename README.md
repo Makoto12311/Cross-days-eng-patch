@@ -1,6 +1,6 @@
 # Cross Days English Patch
 
-**Hey guys! So basically, I made a Cross Days English patch for you all. I'm going to be posting updates here every month. If you want to know how to install it, I'll show you step-by-step in the video link below!**
+**Hey guys! So basically, I made a Cross Days English patch for you all. I Have already finished it so if you want to know how to install it, I'll show you step-by-step in the video link below!**
 
 🎥[Watch the Video Tutorial on YouTube](https://www.youtube.com/watch?v=zJ_I7pwNmQY)
 
