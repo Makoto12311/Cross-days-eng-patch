@@ -6,7 +6,7 @@
 
 **Download game below then use tutorial.**
 
-📥[Download Game File via MediaFire]([https://www.mediafire.com/file/6qz24304nwm6tww/CrossDays.rar/file?action=check])
+📥[Download Game File via MediaFire](https://www.mediafire.com/file/6qz24304nwm6tww/CrossDays.rar/file)
 ### 💬 **Join the Community / Feedback**
 Have questions or want to help test the translation? Reach out here:
 * **Discord User:** `Makoto12311`
